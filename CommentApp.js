@@ -1,3 +1,4 @@
+//CommentApp.js
 import React, { useState } from 'react';
 import { View, TextInput, Button, FlatList, Text, StyleSheet, KeyboardAvoidingView, Platform } from 'react-native';
 
@@ -33,7 +34,7 @@ export default function CommentApp() {
       <Button title="Add Comment" onPress={handleAddComment} disabled={input.trim() === ''} />
 
       <FlatList
-        style={styles.list}
+        style={styles.list}x
         data={comments}
         keyExtractor={(item, index) => index.toString()}
         ListEmptyComponent={<Text style={styles.noComments}>No comments yet.</Text>}
